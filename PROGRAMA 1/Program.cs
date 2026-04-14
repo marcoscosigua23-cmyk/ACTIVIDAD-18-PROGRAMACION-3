@@ -13,18 +13,13 @@ public class CuentaBancaria
     {
         if (monto > 0) 
             
-            Console.WriteLine("monto mayor");
+            Console.WriteLine("Monto Mayor a 0");
+        else
+        {
+            Console.WriteLine("Saldo insuficiente");
+        }
     }
-
-    public void Retirar(double monto)
-    {
-        if (monto > 0 && monto <= saldo) saldo -= monto;
-    }
-
-    public string MostrarSaldo()
-    {
-        return saldo <0 ? saldo.ToString() : "Saldo insuficiente";
-    }
+    
 }
 
 class Program
@@ -37,6 +32,6 @@ class Program
         double monto = double.Parse(Console.ReadLine());
         cuenta.Depositar(monto);
 
-        Console.WriteLine( cuenta.MostrarSaldo());
+       
     }
 }
